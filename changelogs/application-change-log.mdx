@@ -5,6 +5,20 @@ icon: "bullhorn"
 iconType: "regular"
 ---
 
+<Update label="2026-12-11" description="v1.8.6">
+  ## Batch numbers on manual imports
+  - When you upload a respondent file to an existing survey, ReDem now adds a batch-number to the new respondents (1 for the first upload, 2 for the next, and so on). The batch-number shows in the respondent table and can be filtered in data visualization. Respondents keep their original batch-number when a later file includes them again.
+
+  ## Decipher Integration Assistant
+  - Fixed a bug where generating the Decipher script failed when Enable Data Cleaning was turned off. Generation now works with data cleaning on or off.
+
+  ## Cleaning Settings
+  - Suggested cleaning settings for API v3 surveys now only include quality checks that have data points, and category thresholds scale with the number of data points. After an auto-import, Cleaning Settings shows only the quality checks that were actually imported.
+
+  ## Quality Checks
+  - Fixed a bug where changing quality checks on surveys with 5,000+ respondents could fail.
+</Update>
+
 <Update label="2026-11-26" description="v1.8.4">
   ## Open-Ended Score
   - Very short answers now keep the same category when the same question and answer appear again in a survey. Identical text, such as "I don't know", stays in one category across respondents.
